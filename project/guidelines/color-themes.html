@@ -1,0 +1,44 @@
+<!-- @dsCard group="Colors" viewport="700x300" name="Theming · dark + light" subtitle="Full dual token set — same semantics, two surfaces" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-sans); display: flex; }
+  .pane { flex: 1; background: var(--page-glow), var(--bg); color: var(--text); padding: 22px; min-height: 256px; }
+  .tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); margin-bottom: 14px; }
+  .card { background: var(--s1); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px; box-shadow: var(--shadow-elevated); }
+  .row { display: flex; align-items: center; gap: 10px; }
+  .num { font-family: var(--font-mono); font-size: 40px; font-weight: 600; letter-spacing: -.02em; }
+  .op { color: var(--accent); }
+  .btn { margin-top: 14px; display: inline-flex; padding: 10px 18px; border-radius: 12px; background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 14px; box-shadow: var(--glow-accent); }
+  .chips { display: flex; gap: 6px; margin-top: 12px; }
+  .chip { font-family: var(--font-mono); font-size: 12px; padding: 6px 11px; border-radius: 999px; }
+</style>
+</head>
+<body>
+  <div class="pane">
+    <div class="tag">dark · default</div>
+    <div class="card">
+      <div class="row"><span class="num">47 <span class="op">×</span> 8</span></div>
+      <div class="chips">
+        <span class="chip" style="background: var(--good-soft); color: var(--good);">94%</span>
+        <span class="chip" style="background: var(--accent-soft); color: var(--accent);">рек. 47</span>
+      </div>
+      <div class="btn">Начать</div>
+    </div>
+  </div>
+  <div class="pane" data-theme="light">
+    <div class="tag">light</div>
+    <div class="card">
+      <div class="row"><span class="num">47 <span class="op">×</span> 8</span></div>
+      <div class="chips">
+        <span class="chip" style="background: var(--good-soft); color: var(--good);">94%</span>
+        <span class="chip" style="background: var(--accent-soft); color: var(--accent);">рек. 47</span>
+      </div>
+      <div class="btn">Начать</div>
+    </div>
+  </div>
+</body>
+</html>

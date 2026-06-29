@@ -1,0 +1,35 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Status hues" subtitle="good / bad / warn — solid + soft tint, shared across themes" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { display: flex; gap: 12px; padding: 22px; }
+  .col { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+  .solid { border-radius: var(--radius-xs); padding: 12px 14px; font-weight: 600; font-size: 13px; color: #fff; }
+  .soft { border-radius: var(--radius-xs); padding: 10px 14px; font-weight: 500; font-size: 12px; }
+  .hex { font-family: var(--font-mono); font-size: 10px; color: var(--faint); padding-left: 2px; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="col">
+      <div class="solid" style="background: var(--good);">✓ Верно</div>
+      <div class="soft" style="background: var(--good-soft); color: var(--good);">--good-soft</div>
+      <div class="hex">--good · #46d39a</div>
+    </div>
+    <div class="col">
+      <div class="solid" style="background: var(--bad);">✕ Ошибка</div>
+      <div class="soft" style="background: var(--bad-soft); color: var(--bad);">--bad-soft</div>
+      <div class="hex">--bad · #ff6b78</div>
+    </div>
+    <div class="col">
+      <div class="solid" style="background: var(--warn);">⚠ Внимание</div>
+      <div class="soft" style="background: var(--warn-soft); color: var(--warn);">--warn-soft</div>
+      <div class="hex">--warn · #ffc861</div>
+    </div>
+  </div>
+</body>
+</html>

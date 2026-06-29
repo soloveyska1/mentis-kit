@@ -1,0 +1,27 @@
+<!-- @dsCard group="Brand" viewport="700x170" name="Logo mark" subtitle="The “m” monogram — gradient rounded-square with accent glow" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page-glow), var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { display: flex; align-items: center; gap: 20px; padding: 28px 24px; }
+  .logo { width: 64px; height: 64px; border-radius: 16px; flex: none; background: var(--grad-accent); display: grid; place-items: center; font-weight: 800; color: #fff; font-size: 34px; box-shadow: var(--glow-accent); }
+  .lock { display: flex; align-items: center; gap: 12px; }
+  .lock .logo-sm { width: 34px; height: 34px; border-radius: 10px; font-size: 18px; box-shadow: var(--glow-accent-sm); }
+  .name { font-weight: 700; letter-spacing: -.01em; font-size: 19px; }
+  .name span { color: var(--faint); font-weight: 500; }
+  .meta { font-family: var(--font-mono); font-size: 10px; color: var(--faint); margin-top: 9px; letter-spacing: .04em; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="logo">m</div>
+    <div>
+      <div class="lock"><div class="logo logo-sm">m</div><div class="name">mentis <span>· устный счёт</span></div></div>
+      <div class="meta">monogram + wordmark · radius 10–16 · --grad-accent + glow</div>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,36 @@
+/* mentis — elevation, glow & glass.
+   Depth is carried by the surface ramp + hairlines and, on dark, a restrained
+   accent GLOW. Light gets true soft shadows (no ramp contrast to lean on).
+   The ambient page wash is built from theme vars so it adapts per theme. */
+
+:root {
+  /* accent glow — the signature elevation on dark */
+  --glow-accent:       0 12px 36px -8px rgba(var(--glow-rgb), .45);   /* @kind shadow */
+  --glow-accent-hover: 0 16px 46px -8px rgba(var(--glow-rgb), .58);   /* @kind shadow */
+  --glow-accent-sm:    0 6px 18px -4px rgba(var(--glow-rgb), .5);     /* @kind shadow */
+
+  /* neutral shadows (primarily for light theme depth) */
+  --shadow-sm:   0 1px 2px rgba(15,18,30,.06), 0 2px 6px rgba(15,18,30,.05);   /* @kind shadow */
+  --shadow-card: 0 1px 3px rgba(15,18,30,.05), 0 8px 28px -10px rgba(15,18,30,.14); /* @kind shadow */
+  --shadow-lift: 0 10px 34px -10px rgba(15,18,30,.22);                          /* @kind shadow */
+
+  /* glass — translucent panel over the ambient wash */
+  --glass-blur: blur(20px) saturate(160%);  /* @kind other */
+
+  /* ambient page wash — two soft accent radials, alpha from theme vars */
+  --page-glow:
+    radial-gradient(1200px 760px at 82% -10%, rgba(var(--glow-rgb), var(--glow-a1)), transparent 58%),
+    radial-gradient(980px 640px at 6% 112%,  rgba(var(--glow-rgb), var(--glow-a2)), transparent 56%);  /* @kind other */
+
+  /* focus ring */
+  --focus-ring:   2px solid var(--accent);
+  --focus-offset: 2px;
+
+  /* the rare gradient — reserved for the mark & a few hero accents */
+  --grad-accent: linear-gradient(135deg, var(--accent), var(--accent-2));  /* @kind other */
+}
+
+/* On dark, cards stay shadowless (ramp + hairline do the work). On light,
+   they pick up a soft neutral shadow. Components read --shadow-elevated. */
+:root            { --shadow-elevated: none; }
+[data-theme="light"] { --shadow-elevated: var(--shadow-card); }

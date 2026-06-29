@@ -1,0 +1,65 @@
+/* mentis — typography.
+   The signature rule: "Grotesk speaks, mono counts."
+   · --font-sans (Onest)        → all UI text, prose, headings, labels-in-prose
+   · --font-mono (IBM Plex Mono) → EVERY numeral, timer, metric, eyebrow label
+   Numerals are tabular by nature of the mono face — values never reflow. */
+
+:root {
+  /* ---- families ---- */
+  --font-sans: "Onest", -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif; /* @kind font */
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;          /* @kind font */
+  --font:      var(--font-sans);  /* @kind font */
+  --font-num:  var(--font-mono);  /* @kind font */
+
+  --tnum: "tnum" 1;  /* @kind other */
+
+  /* ---- type scale (px) ---- */
+  --fs-display: clamp(34px, 6vw, 52px);    /* @kind font */
+  --fs-problem: clamp(52px, 13vw, 116px);  /* @kind font */
+  --fs-score:   clamp(60px, 16vw, 120px);  /* @kind font */
+  --fs-h2:      21px;  /* @kind font */
+  --fs-lg:      18px;  /* @kind font */
+  --fs-body:    16px;  /* @kind font */
+  --fs-md:      15px;  /* @kind font */
+  --fs-sm:      14px;  /* @kind font */
+  --fs-xs:      13px;  /* @kind font */
+  --fs-2xs:     11px;  /* @kind font */
+
+  /* ---- weights ---- */
+  --fw-regular: 400;  /* @kind other */
+  --fw-medium:  500;  /* @kind other */
+  --fw-semi:    600;  /* @kind other */
+  --fw-bold:    700;  /* @kind other */
+  --fw-black:   800;  /* @kind other */
+
+  /* ---- line-heights ---- */
+  --lh-tight:   1.04;  /* @kind other */
+  --lh-snug:    1.28;  /* @kind other */
+  --lh-body:    1.5;   /* @kind other */
+  --lh-relaxed: 1.62;  /* @kind other */
+
+  /* ---- tracking ---- */
+  --ls-display: -.025em;  /* @kind other */
+  --ls-num:     -.01em;   /* @kind other */
+  --ls-normal:  0;        /* @kind other */
+  --ls-label:   .14em;    /* @kind other */
+}
+
+/* Numerals & data readouts — the mono "instrument" face, tabular. */
+.tnum, .mentis-num {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: var(--tnum);
+  letter-spacing: var(--ls-num);
+  font-style: normal;
+}
+
+/* Micro-label: the small UPPERCASE mono eyebrow used across the system. */
+.mentis-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--faint);
+}

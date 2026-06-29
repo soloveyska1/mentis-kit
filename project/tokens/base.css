@@ -1,0 +1,35 @@
+/* mentis — base resets & shared primitives. Imported last. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+/* Numerals & data readouts → mono, tabular (see typography.css for full rule). */
+.tnum {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum" 1;
+  letter-spacing: -.01em;
+}
+
+/* Page surface: theme background + ambient accent wash. */
+.mentis-surface {
+  background: var(--page-glow), var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  line-height: var(--lh-body);
+}
+
+.mentis-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-2xs);
+  font-weight: var(--fw-medium);
+  letter-spacing: var(--ls-label);
+  text-transform: uppercase;
+  color: var(--faint);
+}
+
+.mentis-focusable:focus-visible {
+  outline: var(--focus-ring);
+  outline-offset: var(--focus-offset);
+}

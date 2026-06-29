@@ -1,0 +1,26 @@
+<!-- @dsCard group="Type" viewport="700x230" name="Scale & labels" subtitle="Grotesk body & headings; mono eyebrows and data labels" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { padding: 22px; display: flex; flex-direction: column; gap: 14px; }
+  .row { display: flex; align-items: baseline; gap: 16px; }
+  .ex { flex: 1; }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--faint); white-space: nowrap; }
+  .eyebrow { font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
+  .label { font-family: var(--font-mono); font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--faint); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="row"><div class="ex eyebrow">Сводка</div><div class="meta">mono eyebrow · .14em</div></div>
+    <div class="row"><div class="ex" style="font-size:21px;font-weight:600;letter-spacing:-.01em;">Заголовок раздела — Onest 600</div><div class="meta">--fs-h2</div></div>
+    <div class="row"><div class="ex" style="font-size:16px;color:var(--text);">Основной текст — Onest Regular 16px</div><div class="meta">--fs-body</div></div>
+    <div class="row"><div class="ex" style="font-size:14px;color:var(--muted);">Вторичный текст — 14px muted</div><div class="meta">--fs-sm</div></div>
+    <div class="row"><div class="ex label">точность · задач / мин</div><div class="meta">mono label · .1em</div></div>
+  </div>
+</body>
+</html>

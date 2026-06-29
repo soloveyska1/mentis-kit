@@ -1,0 +1,34 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Iris accent" subtitle="One confident accent — solid, strong, soft, faint, on-accent" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page-glow), var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { display: flex; gap: 12px; padding: 22px; align-items: stretch; }
+  .sw { flex: 1; border-radius: var(--radius-sm); border: 1px solid var(--line); padding: 13px; display: flex; flex-direction: column; justify-content: space-between; min-height: 92px; }
+  .nm { font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: .02em; }
+  .val { font-family: var(--font-mono); font-size: 10px; letter-spacing: .02em; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sw" style="background: var(--accent); color: var(--on-accent); box-shadow: var(--glow-accent);">
+      <div class="nm">--accent</div><div class="val">#6f5cf5</div>
+    </div>
+    <div class="sw" style="background: var(--accent-strong); color: var(--on-accent);">
+      <div class="nm">--accent-strong</div><div class="val">hover</div>
+    </div>
+    <div class="sw" style="background: var(--accent-soft);">
+      <div class="nm" style="color: var(--accent);">--accent-soft</div><div class="val" style="color: var(--faint);">16%</div>
+    </div>
+    <div class="sw" style="background: var(--accent-faint);">
+      <div class="nm" style="color: var(--accent);">--accent-faint</div><div class="val" style="color: var(--faint);">8%</div>
+    </div>
+    <div class="sw" style="background: var(--grad-accent); color: var(--on-accent);">
+      <div class="nm">--grad-accent</div><div class="val">rare · 135°</div>
+    </div>
+  </div>
+</body>
+</html>

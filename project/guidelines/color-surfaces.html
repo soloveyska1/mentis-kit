@@ -1,0 +1,24 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Neutral surfaces" subtitle="The precise dark ramp: bg → s1 → s2 → s3" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { display: flex; gap: 12px; padding: 22px; }
+  .sw { flex: 1; border-radius: var(--radius-sm); border: 1px solid var(--line); padding: 14px; min-height: 96px; display: flex; flex-direction: column; justify-content: space-between; }
+  .nm { font-family: var(--font-mono); font-size: 12px; font-weight: 500; }
+  .hex { font-family: var(--font-mono); font-size: 10px; color: var(--faint); }
+  .role { font-size: 11px; color: var(--muted); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="sw" style="background: var(--bg);"><div class="nm">--bg</div><div><div class="role">page</div><div class="hex">#08090d</div></div></div>
+    <div class="sw" style="background: var(--s1);"><div class="nm">--s1</div><div><div class="role">cards</div><div class="hex">#101218</div></div></div>
+    <div class="sw" style="background: var(--s2);"><div class="nm">--s2</div><div><div class="role">inputs · chips</div><div class="hex">#171a22</div></div></div>
+    <div class="sw" style="background: var(--s3);"><div class="nm">--s3</div><div><div class="role">active · raised</div><div class="hex">#20232e</div></div></div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!-- @dsCard group="Colors" viewport="700x150" name="Text ramp" subtitle="Three-step on-dark text: text → muted → faint" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--bg); font-family: var(--font-sans); }
+  .wrap { padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+  .row { display: flex; align-items: baseline; gap: 16px; }
+  .t { font-size: 22px; font-weight: 600; letter-spacing: -.01em; flex: 1; }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--faint); }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="row"><div class="t" style="color: var(--text);">Primary — headings & values</div><div class="meta">--text · #f4f6fb</div></div>
+    <div class="row"><div class="t" style="color: var(--muted);">Secondary — body & descriptions</div><div class="meta">--muted · #a2abbd</div></div>
+    <div class="row"><div class="t" style="color: var(--faint);">Tertiary — labels, captions, disabled</div><div class="meta">--faint · #646d80</div></div>
+  </div>
+</body>
+</html>

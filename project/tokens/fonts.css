@@ -1,0 +1,12 @@
+/* mentis — webfonts.
+   The brand pairing: a refined neutral grotesk that speaks, and a monospaced
+   face that COUNTS. Every numeral, timer, label and data readout is mono —
+   the instrument-grade signature of the system.
+
+   · Onest        — UI & prose grotesk (full Cyrillic, Söhne-class neutrality)
+   · IBM Plex Mono — all numerals & micro-labels (full Cyrillic, measured)
+
+   Loaded from Google Fonts. The @font-face rules (and their gstatic binaries)
+   live in the imported stylesheet, so consumers inherit the fonts. */
+
+@import url('https://fonts.googleapis.com/css2?family=Onest:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600;700&display=swap');

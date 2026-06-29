@@ -1,0 +1,34 @@
+<!-- @dsCard group="Spacing" viewport="700x200" name="Elevation" subtitle="Dark = accent glow + ramp; light = soft neutral shadow" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; font-family: var(--font-sans); display: flex; }
+  .pane { flex: 1; padding: 26px 22px; background: var(--page-glow), var(--bg); color: var(--text); min-height: 148px; }
+  .tag { font-family: var(--font-mono); font-size: 10px; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); margin-bottom: 16px; }
+  .row { display: flex; gap: 16px; align-items: center; }
+  .item { display: flex; flex-direction: column; gap: 9px; align-items: center; }
+  .btn { padding: 12px 20px; border-radius: var(--radius-sm); background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 14px; box-shadow: var(--glow-accent); }
+  .card { width: 110px; height: 54px; border-radius: var(--radius-sm); background: var(--s1); border: 1px solid var(--line); box-shadow: var(--shadow-elevated); }
+  .nm { font-family: var(--font-mono); font-size: 10px; color: var(--faint); }
+</style>
+</head>
+<body>
+  <div class="pane">
+    <div class="tag">dark</div>
+    <div class="row">
+      <div class="item"><div class="btn">Начать</div><div class="nm">--glow-accent</div></div>
+      <div class="item"><div class="card"></div><div class="nm">card · ramp+line</div></div>
+    </div>
+  </div>
+  <div class="pane" data-theme="light">
+    <div class="tag">light</div>
+    <div class="row">
+      <div class="item"><div class="btn">Начать</div><div class="nm">--glow-accent</div></div>
+      <div class="item"><div class="card"></div><div class="nm">card · --shadow-card</div></div>
+    </div>
+  </div>
+</body>
+</html>

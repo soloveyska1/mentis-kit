@@ -1,0 +1,88 @@
+/* mentis — color system (dual theme).
+   ───────────────────────────────────────────────────────────────────────────
+   One confident IRIS accent (no rainbow, no gradient-everywhere). Depth from a
+   precise neutral ramp + hairlines; the accent appears sparingly and decisively.
+   Dark is the default (:root). Light is opt-in via [data-theme="light"].
+   Component code references the stable names below — both themes set them. */
+
+:root {
+  /* ============ ACCENT (shared hue family) ============ */
+  --accent:        #6f5cf5;                    /* @kind color */
+  --accent-strong: #8273ff;                    /* @kind color */
+  --accent-2:      #5b73ff;                     /* @kind color */
+  --accent-soft:   rgba(111,92,245,.16);        /* @kind color */
+  --accent-faint:  rgba(111,92,245,.08);        /* @kind color */
+  --on-accent:     #ffffff;                     /* @kind color */
+
+  /* ============ STATUS (shared) ============ */
+  --good:      #46d39a;  /* @kind color */
+  --good-soft: rgba(70,211,154,.16);  /* @kind color */
+  --bad:       #ff6b78;  /* @kind color */
+  --bad-soft:  rgba(255,107,120,.16);  /* @kind color */
+  --warn:      #ffc861;  /* @kind color */
+  --warn-soft: rgba(255,200,97,.16);  /* @kind color */
+
+  /* ============ DARK THEME (default) ============ */
+  --bg:   #08090d;  /* @kind color */
+  --s1:   #101218;  /* @kind color */
+  --s2:   #171a22;  /* @kind color */
+  --s3:   #20232e;  /* @kind color */
+
+  --line:        rgba(255,255,255,.08);  /* @kind color */
+  --line-strong: rgba(255,255,255,.15);  /* @kind color */
+
+  --text:  #f4f6fb;  /* @kind color */
+  --muted: #a2abbd;  /* @kind color */
+  --faint: #646d80;  /* @kind color */
+
+  /* glass + ambient (theme-specific) */
+  --glass-bg:   rgba(18,20,28,.62);            /* @kind color */
+  --glow-rgb:   111,92,245;                     /* @kind other */
+  --glow-a1:    .16;                            /* @kind other */
+  --glow-a2:    .12;                            /* @kind other */
+
+  /* ============ SEMANTIC ALIASES (stable API) ============ */
+  --surface-page:   var(--bg);
+  --surface-card:   var(--s1);
+  --surface-inset:  var(--s2);
+  --surface-raised: var(--s3);
+  --text-primary:   var(--text);
+  --text-secondary: var(--muted);
+  --text-tertiary:  var(--faint);
+  --border:         var(--line);
+  --border-strong:  var(--line-strong);
+}
+
+/* ============ LIGHT THEME ============ */
+[data-theme="light"] {
+  --accent:        #5d4be8;  /* @kind color */
+  --accent-strong: #4c3ad6;  /* @kind color */
+  --accent-2:      #5566f0;  /* @kind color */
+  --accent-soft:   rgba(93,75,232,.12);  /* @kind color */
+  --accent-faint:  rgba(93,75,232,.06);  /* @kind color */
+  --on-accent:     #ffffff;  /* @kind color */
+
+  --good:      #15a06a;  /* @kind color */
+  --good-soft: rgba(21,160,106,.12);  /* @kind color */
+  --bad:       #e0455a;  /* @kind color */
+  --bad-soft:  rgba(224,69,90,.12);  /* @kind color */
+  --warn:      #b9821a;  /* @kind color */
+  --warn-soft: rgba(185,130,26,.14);  /* @kind color */
+
+  --bg:   #f5f6fb;  /* @kind color */
+  --s1:   #ffffff;  /* @kind color */
+  --s2:   #eef0f6;  /* @kind color */
+  --s3:   #e4e7f0;  /* @kind color */
+
+  --line:        rgba(17,21,34,.10);  /* @kind color */
+  --line-strong: rgba(17,21,34,.17);  /* @kind color */
+
+  --text:  #12141c;  /* @kind color */
+  --muted: #565f70;  /* @kind color */
+  --faint: #8a92a3;  /* @kind color */
+
+  --glass-bg: rgba(255,255,255,.66);  /* @kind color */
+  --glow-rgb: 93,75,232;  /* @kind other */
+  --glow-a1:  .10;  /* @kind other */
+  --glow-a2:  .07;  /* @kind other */
+}

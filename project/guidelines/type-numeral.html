@@ -1,0 +1,27 @@
+<!-- @dsCard group="Type" viewport="700x200" name="Numerals · IBM Plex Mono" subtitle="The instrument face — every number is mono & tabular" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../styles.css" />
+<style>
+  body { margin: 0; background: var(--page-glow), var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .wrap { padding: 18px 24px; display: flex; align-items: center; gap: 40px; }
+  .problem { font-family: var(--font-mono); font-size: 80px; font-weight: 600; letter-spacing: -.03em; line-height: 1; display: flex; align-items: center; gap: .22em; font-variant-numeric: tabular-nums; }
+  .problem .op { color: var(--accent); }
+  .meta { font-family: var(--font-mono); font-size: 11px; color: var(--faint); line-height: 1.9; letter-spacing: .03em; }
+  .meta b { color: var(--muted); font-weight: 600; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="problem">47<span class="op">×</span>8</div>
+    <div class="meta">
+      <b>numbers are mono</b><br>
+      --fs-problem · clamp 52→116px<br>
+      600 · −.03em · tabular-nums<br>
+      operator in --accent
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!-- @dsCard group="Components" viewport="700x600" name="Core primitives" subtitle="Buttons, chips, segmented, toggles, stats, badges, numpad, tiles" -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="stylesheet" href="../../styles.css" />
+<style>
+  body { margin: 0; background: var(--page-glow), var(--bg); font-family: var(--font-sans); color: var(--text); }
+  .pane { padding: 24px; display: flex; flex-direction: column; gap: 22px; }
+  .grp { display: flex; flex-direction: column; gap: 10px; }
+  .eye { font-family: var(--font-mono); font-size: 11px; font-weight: 500; letter-spacing: .14em; text-transform: uppercase; color: var(--faint); }
+  .row { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; }
+  [data-lucide] { width: 21px; height: 21px; }
+</style>
+</head>
+<body>
+  <div id="root" class="pane"></div>
+  <script src="https://unpkg.com/react@18.3.1/umd/react.development.js" integrity="sha384-hD6/rw4ppMLGNu3tX5cjIb+uRZ7UkRJ6BPkLpg4hAu/6onKUg4lLsHAs9EBPT82L" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" integrity="sha384-u6aeetuaXnQ38mYT8rp6sbXaQe3NL9t+IBXmnYxwkUI2Hw4bsp2Wvmx4yRQF1uAm" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" integrity="sha384-m08KidiNqLdpJqLq95G/LEi8Qvjl/xUYll3QILypMoQ65QorJ9Lvtp2RXYGBFj1y" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <script src="../../_ds_bundle.js"></script>
+  <script type="text/babel">
+    const { Button, Chip, Segmented, Toggle, Badge, Stat, Numpad, Tile } = window.MentisDesignSystem_065cba;
+    const Icon = ({ name }) => <i data-lucide={name}></i>;
+    function Demo() {
+      const [mode, setMode] = React.useState("adaptive");
+      const [dur, setDur] = React.useState("120");
+      const [ops, setOps] = React.useState({ add: true, mul: true });
+      const [sound, setSound] = React.useState(true);
+      const toggleOp = (k) => setOps((o) => ({ ...o, [k]: !o[k] }));
+      React.useEffect(() => { if (window.lucide) lucide.createIcons({ attrs: { "stroke-width": 1.75 } }); });
+      const G = ({ label, children }) => (
+        <div className="grp"><div className="eye">{label}</div><div className="row">{children}</div></div>
+      );
+      return (
+        <React.Fragment>
+          <G label="Buttons">
+            <Button>Начать ⏎</Button>
+            <Button variant="ghost">Завершить</Button>
+            <Button size="sm" variant="ghost">Меню</Button>
+            <Button disabled>Недоступно</Button>
+          </G>
+          <G label="Chips · operations">
+            <Chip op="+" on={ops.add} onClick={() => toggleOp("add")}>Сложение</Chip>
+            <Chip op="−" on={ops.sub} onClick={() => toggleOp("sub")}>Вычитание</Chip>
+            <Chip op="×" on={ops.mul} onClick={() => toggleOp("mul")}>Умножение</Chip>
+          </G>
+          <G label="Segmented">
+            <Segmented value={mode} onChange={setMode}
+              options={[{value:"adaptive",label:"Адаптив · поток"},{value:"sprint",label:"Спринт · Zetamac"}]} />
+            <Segmented size="sm" value={dur} onChange={setDur}
+              options={[{value:"30",label:"30с"},{value:"120",label:"2мин"},{value:"0",label:"∞"}]} />
+          </G>
+          <G label="Toggle · Badges">
+            <Toggle on={sound} onChange={setSound} />
+            <Badge variant="solid">★ Новый рекорд</Badge>
+            <Badge tone="good">точность 94%</Badge>
+            <Badge tone="bad">к повтору 6</Badge>
+          </G>
+          <G label="Stats">
+            <Stat boxed value="42" label="задач / мин" />
+            <Stat boxed value="94%" label="точность" tone="good" />
+            <Stat boxed value="1.4с" label="медиана" />
+            <Stat boxed value="2.8с" label="p90 время" tone="accent" />
+          </G>
+          <div className="row" style={{ alignItems: "flex-start" }}>
+            <div className="grp"><div className="eye">Tile</div>
+              <Tile icon={<Icon name="brain" />} title="Числовой ряд" subtitle="Рабочая память — цифры вперёд и наоборот" best="рек. 8 цифр" style={{ width: 230 }} />
+            </div>
+            <div className="grp"><div className="eye">Numpad</div><Numpad onKey={() => {}} /></div>
+          </div>
+        </React.Fragment>
+      );
+    }
+    ReactDOM.createRoot(document.getElementById("root")).render(<Demo />);
+  </script>
+</body>
+</html>
